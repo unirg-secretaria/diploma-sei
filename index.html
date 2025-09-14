@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Confirmação de Diploma - UnirG</title>
+<style>
+  :root{
+    --unirg-blue: #0a3d7c; /* cor principal UnirG - ajuste se quiser */
+    --unirg-blue-light: #e9f0fb; /* tom suave para cabeçalho */
+    --muted: #6b6b6b;
+    --card-bg: #ffffff;
+    --status-green: #cfe9d6;
+    --status-green-text: #0b6b2f;
+    --container-width: 920px;
+    --shadow: 0 6px 18px rgba(0,0,0,0.06);
+    font-family: "Arial", "Helvetica", sans-serif;
+  }
+
+  body{
+    margin:0;
+    background:#f7f8fb;
+    display:flex;
+    justify-content:center;
+    padding:36px 16px;
+  }
+
+  .page{
+    width:100%;
+    max-width:var(--container-width);
+    background:transparent;
+  }
+
+  /* header */
+  .header{
+    background: linear-gradient(180deg, var(--unirg-blue-light), #fff 60%);
+    padding:18px 24px;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    border-radius:8px 8px 0 0;
+    box-shadow: var(--shadow);
+  }
+  .logo{
+    width:140px;
+    flex:0 0 140px;
+  }
+  .logo img{
+    width:100%;
+    height:auto;
+    display:block;
+  }
+  .brand{
+    flex:1;
+  }
+  .brand h1{
+    margin:0;
+    font-size:34px;
+    color:var(--unirg-blue);
+    font-weight:700;
+    letter-spacing:0.2px;
+  }
+
+  /* content card */
+  .card{
+    background:var(--card-bg);
+    padding:28px;
+    box-shadow: var(--shadow);
+    border-radius:6px;
+    margin-top:18px;
+  }
+
+  .candidate-name{
+    font-size:28px;
+    font-weight:800;
+    color:#222;
+    margin:6px 0 18px 0;
+  }
+
+  .info-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:12px 36px;
+    align-items:start;
+  }
+
+  .info-item{
+    font-size:16px;
+    color:var(--muted);
+    line-height:1.6;
+  }
+  .info-item b{
+    color:#222;
+    font-weight:700;
+    display:inline-block;
+    width:150px;
+  }
+
+  /* status box */
+  .status{
+    margin-top:20px;
+    background:var(--status-green);
+    padding:18px 22px;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:16px;
+  }
+  .status .label{
+    font-size:18px;
+    color:var(--muted);
+  }
+  .status .state{
+    font-size:20px;
+    font-weight:800;
+    color:var(--status-green-text);
+  }
+
+  /* footer */
+  .footer{
+    margin-top:18px;
+    padding:12px 18px;
+    font-size:14px;
+    color:var(--muted);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-top:1px solid #f0f0f0;
+    background:#fff;
+    border-radius:0 0 6px 6px;
+  }
+
+  .footer .contact{
+    font-weight:600;
+    color:var(--unirg-blue);
+  }
+
+  /* responsive */
+  @media (max-width:720px){
+    .info-grid{ grid-template-columns: 1fr; }
+    .logo{ width:120px; flex:0 0 120px; }
+    .brand h1{ font-size:26px; }
+    .candidate-name{ font-size:22px; }
+  }
+</style>
+</head>
+<body>
+  <div class="page" role="main" aria-labelledby="title">
+    <header class="header" aria-hidden="false">
+      <div class="logo" aria-hidden="true">
+        <!-- Coloque o ficheiro do logotipo na mesma pasta com este nome, ou altere o src -->
+        <img src="Logotipo_UnirG_mobile@2.png" alt="Logotipo UnirG">
+      </div>
+      <div class="brand">
+        <h1 id="title">UnirG - Universidade de Gurupi</h1>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="candidate">
+      <div id="candidate" class="candidate-name">DEYVID JOSÉ BARBOZA</div>
+
+      <div class="info-grid" role="list">
+        <div class="info-item" role="listitem"><b>CPF:</b> 121.130.607-01</div>
+        <div class="info-item" role="listitem"><b>Data de Nascimento:</b> 20/01/1988</div>
+
+        <div class="info-item" role="listitem"><b>Naturalidade:</b> ESPÍRITO SANTO</div>
+        <div class="info-item" role="listitem"><b>RG / Passaporte:</b> FU820954</div>
+
+        <div class="info-item" role="listitem"><b>Sexo:</b> Masculino</div>
+        <div class="info-item" role="listitem"><b>Status do Diploma:</b> Ativo</div>
+      </div>
+
+      <div class="status" role="status" aria-live="polite" style="margin-top:26px;">
+        <div class="label">Status do diploma:</div>
+        <div class="state">Ativo</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>Contato da Secretaria Académica</div>
+      <div class="contact">e-mail: <a href="mailto:secretaria@unirg.com.br">secretaria@unirg.com.br</a></div>
+    </footer>
+  </div>
+</body>
+</html>
